@@ -1,0 +1,31 @@
+Read + preparation: 1.825s
+Rows/model=4,999,615, features=5, models=4, parallel=1, threads/model=6
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.039975 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.021768 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.020409 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.019372 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+Training batch: 61.791s
+Model 1: fit=16.302s, completed rounds=300
+Model 2: fit=15.304s, completed rounds=300
+Model 3: fit=15.379s, completed rounds=300
+Model 4: fit=14.793s, completed rounds=300

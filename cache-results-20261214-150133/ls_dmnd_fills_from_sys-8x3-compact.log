@@ -1,0 +1,108 @@
+Read + preparation: 1.573s
+Placement=compact, force_row_wise=True
+Rows/model=4,999,615, features=5, models=24, parallel=8, threads/model=3
+Worker CPUs: (0, 1, 2)
+Worker CPUs: (3, 4, 5)
+Worker CPUs: (6, 7, 8)
+Worker CPUs: (9, 10, 11)
+Worker CPUs: (12, 13, 14)
+Worker CPUs: (15, 16, 17)
+Worker CPUs: (18, 19, 20)
+Worker CPUs: (21, 22, 23)
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+[LightGBM] [Info] Total Bins 1027
+[LightGBM] [Info] Number of data points in the train set: 4999615, number of used features: 5
+[LightGBM] [Info] Start training from score 11.341006
+Training batch: 90.814s
+Model 1: fit=30.166s, completed rounds=300
+Model 2: fit=30.259s, completed rounds=300
+Model 3: fit=30.190s, completed rounds=300
+Model 4: fit=30.412s, completed rounds=300
+Model 5: fit=29.785s, completed rounds=300
+Model 6: fit=30.226s, completed rounds=300
+Model 7: fit=30.233s, completed rounds=300
+Model 8: fit=30.238s, completed rounds=300
+Model 9: fit=29.542s, completed rounds=300
+Model 10: fit=29.558s, completed rounds=300
+Model 11: fit=29.125s, completed rounds=300
+Model 12: fit=29.172s, completed rounds=300
+Model 13: fit=29.218s, completed rounds=300
+Model 14: fit=29.395s, completed rounds=300
+Model 15: fit=29.435s, completed rounds=300
+Model 16: fit=29.559s, completed rounds=300
+Model 17: fit=28.615s, completed rounds=300
+Model 18: fit=29.524s, completed rounds=300
+Model 19: fit=29.454s, completed rounds=300
+Model 20: fit=31.188s, completed rounds=300
+Model 21: fit=28.674s, completed rounds=300
+Model 22: fit=29.094s, completed rounds=300
+Model 23: fit=29.096s, completed rounds=300
+Model 24: fit=29.025s, completed rounds=300

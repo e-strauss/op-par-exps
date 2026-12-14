@@ -1,0 +1,84 @@
+ls_dmnd_fills_from_sys-2x3-same-ccd
+2026-12-14T14:10:12+01:00
+mask 3-5 threads 3
+mask 0-47 threads 95
+mask 0-2 threads 3
+2032264   0 Rl   ThreadPoolExecu
+2032265   3 Rl   ThreadPoolExecu
+2032266   1 Rl   ThreadPoolExecu
+2032267   2 Rl   ThreadPoolExecu
+2032268   4 Rl   ThreadPoolExecu
+2032269   5 Rl   ThreadPoolExecu
+2026-12-14T14:10:19+01:00
+mask 3-5 threads 3
+mask 0-47 threads 95
+mask 0-2 threads 3
+2032264   0 Rl   ThreadPoolExecu
+2032265   3 Rl   ThreadPoolExecu
+2032266   1 Rl   ThreadPoolExecu
+2032267   2 Rl   ThreadPoolExecu
+2032268   4 Rl   ThreadPoolExecu
+2032269   5 Rl   ThreadPoolExecu
+ls_dmnd_fills_from_sys-2x3-split-ccd
+2026-12-14T14:10:50+01:00
+mask 0-47 threads 95
+mask 6-8 threads 3
+mask 0-2 threads 3
+2032524   0 Rl   ThreadPoolExecu
+2032525   6 Rl   ThreadPoolExecu
+2032526   8 Rl   ThreadPoolExecu
+2032527   7 Rl   ThreadPoolExecu
+2032528   1 Rl   ThreadPoolExecu
+2032529   2 Rl   ThreadPoolExecu
+2026-12-14T14:10:58+01:00
+mask 0-47 threads 95
+mask 6-8 threads 3
+mask 0-2 threads 3
+2032524   0 Rl   ThreadPoolExecu
+2032525   6 Rl   ThreadPoolExecu
+2032526   8 Rl   ThreadPoolExecu
+2032527   7 Rl   ThreadPoolExecu
+2032528   1 Rl   ThreadPoolExecu
+2032529   2 Rl   ThreadPoolExecu
+ls_hw_pf_dc_fills-2x3-split-ccd
+2026-12-14T14:11:29+01:00
+mask 0-47 threads 95
+mask 6-8 threads 3
+mask 0-2 threads 3
+2032719   0 Rl   ThreadPoolExecu
+2032720   6 Rl   ThreadPoolExecu
+2032723   2 Rl   ThreadPoolExecu
+2032724   1 Rl   ThreadPoolExecu
+2032725   7 Rl   ThreadPoolExecu
+2032726   8 Rl   ThreadPoolExecu
+2026-12-14T14:11:36+01:00
+mask 0-47 threads 95
+mask 6-8 threads 3
+mask 0-2 threads 3
+2032719   0 Rl   ThreadPoolExecu
+2032720   6 Rl   ThreadPoolExecu
+2032723   2 Rl   ThreadPoolExecu
+2032724   1 Rl   ThreadPoolExecu
+2032725   7 Rl   ThreadPoolExecu
+2032726   8 Rl   ThreadPoolExecu
+ls_hw_pf_dc_fills-2x3-same-ccd
+2026-12-14T14:12:09+01:00
+mask 3-5 threads 3
+mask 0-47 threads 95
+mask 0-2 threads 3
+2032924   1 Rl   ThreadPoolExecu
+2032925   3 Rl   ThreadPoolExecu
+2032930   4 Rl   ThreadPoolExecu
+2032931   5 Rl   ThreadPoolExecu
+2032932   2 Rl   ThreadPoolExecu
+2032933   0 Rl   ThreadPoolExecu
+2026-12-14T14:12:17+01:00
+mask 3-5 threads 3
+mask 0-47 threads 95
+mask 0-2 threads 3
+2032924   1 Rl   ThreadPoolExecu
+2032925   3 Rl   ThreadPoolExecu
+2032930   4 Rl   ThreadPoolExecu
+2032931   5 Rl   ThreadPoolExecu
+2032932   2 Rl   ThreadPoolExecu
+2032933   0 Rl   ThreadPoolExecu

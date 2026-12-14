@@ -1,0 +1,10 @@
+# started on Mon Dec 14 14:09:55 2026
+
+1380743234484;;instructions;290866035519;100.00;;
+4158383058;;ls_dmnd_fills_from_sys.lcl_l2;290866035519;100.00;;
+884163311;;ls_dmnd_fills_from_sys.int_cache;290866035519;100.00;;
+9063;;ls_dmnd_fills_from_sys.ext_cache_local;290866035519;100.00;;
+3043544863;;ls_dmnd_fills_from_sys.mem_io_local;290866035519;100.00;;
+50252565831;ns;duration_time;50252565831;100.00;;
+289473279000;ns;user_time;289473279000;100.00;;
+1377630000;ns;system_time;1377630000;100.00;;

@@ -1,0 +1,19 @@
+# started on Mon Dec 14 12:25:38 2026
+
+
+ Performance counter stats for 'python main.py --nrows 5000000 --threads 24 --rounds 300 --models 4 --parallel-folds 2':
+
+ 1,546,344,045,475      cycles:u                                                              
+ 1,426,080,921,789      instructions:u                   #    0.92  insn per cycle            
+    45,563,540,333      cache-references:u                                                    
+    10,326,622,069      cache-misses:u                   #   22.66% of all cache refs         
+             3,737      context-switches                                                      
+               111      cpu-migrations                                                        
+           302,313      page-faults                                                           
+
+      22.697939000 seconds time elapsed
+
+     452.381656000 seconds user
+       1.589868000 seconds sys
+
+
