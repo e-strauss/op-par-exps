@@ -1,0 +1,10 @@
+# started on Mon Dec 14 16:02:27 2026
+
+282072532821;;instructions;72908432907;100.00;;
+1973113728;;ls_hw_pf_dc_fills.lcl_l2;72908432907;100.00;;
+824537594;;ls_hw_pf_dc_fills.int_cache;72908432907;100.00;;
+112475;;ls_hw_pf_dc_fills.ext_cache_local;72908432907;100.00;;
+117672576;;ls_hw_pf_dc_fills.mem_io_local;72908432907;100.00;;
+4734661687;ns;duration_time;4734661687;100.00;;
+72038777000;ns;user_time;72038777000;100.00;;
+865480000;ns;system_time;865480000;100.00;;

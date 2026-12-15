@@ -1,8 +1,9 @@
 # LightGBM cache experiments
 
-Run one script at a time on the EPYC 7443P. Each fit uses the same input
-and seed, reads from a shared dataframe prepared from 5 million CSV rows,
-and requests 300 rounds. Layouts are concurrent fits × threads per fit.
+Run one script at a time on the EPYC 7443P. Within a batch, all fits use
+the same input and seed, share a dataframe, and request 300 rounds.
+Layouts are concurrent fits × threads per fit. Input size is 5 million CSV
+rows except in the size sweep.
 
 | Script | Models per batch | Layouts |
 | --- | ---: | --- |
@@ -10,6 +11,7 @@ and requests 300 rounds. Layouts are concurrent fits × threads per fit.
 | `./profile-scaling.sh` | 24 | Unpinned 4×6, 6×4, 8×3 |
 | `./profile-ccd.sh` | 4 | 2×3 on one CCD and 2×3 across two CCDs |
 | `./profile-topology.sh` | 24 | Row-wise 4×6 unpinned, compact and spread, plus 8×3 compact |
+| `./profile-sizes.sh` | 4 | 1M, 5M and 10M rows with compact 1×24, 2×12 and 4×6 |
 
 The scaling sweep uses 24 models so every layout has a full final wave.
 Compare batch times within each script. For different batch sizes, compare
@@ -32,4 +34,27 @@ and spread 4×6 to hold the core set and team size fixed.
 
 Each script writes paired `.csv` counters and `.log` training output to a
 timestamped directory. Demand fills and hardware prefetches are measured
-in separate passes, with the layout order reversed for the second pass.
+in separate passes.
+
+## Dataset size sweep
+
+Run `./profile-sizes.sh`, then use the printed output directory in place
+of `size-results-...` below.
+
+```bash
+.venv/bin/python summarize-sizes.py size-results-...
+uv run --no-sync --with matplotlib==3.10.7 plot-sizes.py size-results-...
+```
+
+The sweep forces row-wise construction. Compact teams get CPUs 0–23,
+0–11 and 12–23, or four consecutive groups of six. Each size uses the
+first N input rows before filtering. The order of sizes and layouts rotates
+over three repetitions. Each counter group (core, demand or prefetch)
+runs in a separate process, for 81 batches in total.
+
+`runs.csv` contains individual measurements. In `summary.csv` each batch
+time and its sample standard deviation use nine runs. IPC and each fill
+source use the three runs that measured those events. Speedup divides
+the mean 1×24 training time by the layout's mean at the same size.
+Per-million metrics divide by the number of retained rows across four
+models, in millions. Memory/I/O fill counts do not measure DRAM bytes.
